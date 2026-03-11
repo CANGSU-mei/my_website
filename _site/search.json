@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "my_website",
+    "section": "",
+    "text": "This is a Quarto website."
+  },
+  {
+    "objectID": "index.html#to-learn-more-about-quarto-websites-visit-httpsquarto.orgdocswebsites.",
+    "href": "index.html#to-learn-more-about-quarto-websites-visit-httpsquarto.orgdocswebsites.",
+    "title": "my_website",
+    "section": "To learn more about Quarto websites visit https://quarto.org/docs/websites.",
+    "text": "To learn more about Quarto websites visit https://quarto.org/docs/websites.\ntitle: “刘小梅的个人主页”"
+  },
+  {
+    "objectID": "index.html#关于我",
+    "href": "index.html#关于我",
+    "title": "my_website",
+    "section": "关于我",
+    "text": "关于我\n\n学号：2025303110120\n专业：资源环境信息工程\n兴趣：数据分析、机器学习"
+  },
+  {
+    "objectID": "index.html#技能",
+    "href": "index.html#技能",
+    "title": "my_website",
+    "section": "技能",
+    "text": "技能\n\nR 语言\nPython\nQuarto"
+  },
+  {
+    "objectID": "about.html#title-关于",
+    "href": "about.html#title-关于",
+    "title": "About",
+    "section": "title: “关于”",
+    "text": "title: “关于”"
+  },
+  {
+    "objectID": "about.html#详细信息",
+    "href": "about.html#详细信息",
+    "title": "About",
+    "section": "详细信息",
+    "text": "详细信息\n这是一个使用 Quarto 构建的个人网站！\n我建立这个网站是为了记录我在资源环境信息工程、数据分析和编程学习过程中的笔记与心得。希望未来能在这里分享更多有趣的项目。"
+  }
+]
